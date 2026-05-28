@@ -1,0 +1,37 @@
+{
+  "name": "clonespotify",
+  "version": "1.0.0",
+  "description": "Este é um projeto de clone do Spotify, desenvolvido para fins educacionais. O objetivo é criar uma interface semelhante à do Spotify, utilizando tecnologias web modernas.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "tailwindcss -i ./input.css -o ./src/css/style.css --watch",
+    "build": "tailwindcss -i ./input.css -o ./src/css/style.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reeincs/CloneSpotify.git"
+  },
+  "keywords": [
+    "tailwindcss",
+    "spotify",
+    "clone",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/reeincs/CloneSpotify/issues"
+  },
+  "homepage": "https://github.com/reeincs/CloneSpotify#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.9",
+    "tailwindcss": "^4.2.2"
+  }
+}
